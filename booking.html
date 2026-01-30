@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book a Court - SportZone</title>
+    <meta name="description"
+        content="Book your favorite indoor sports court at SportZone. Easy online booking for badminton, basketball, football, tennis and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-volleyball-ball"></i>
+                SportZone
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Login</a>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="facilities.html" class="mobile-nav-link">Facilities</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+            <li><a href="booking.html" class="btn btn-primary btn-block mt-2">Book Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Book a Court</h1>
+            <div class="page-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Book a Court</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Section -->
+    <section class="section">
+        <div class="container">
+            <div class="booking-container">
+                <!-- Main Booking Area -->
+                <div class="booking-main">
+                    <!-- Step 1: Sport Selection -->
+                    <div class="booking-step" id="step1">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">1</div>
+                            <h3 class="booking-step-title">Select Sport</h3>
+                        </div>
+                        <div class="sport-options" id="sportOptions">
+                            <div class="sport-option" data-sport="badminton" data-price="25">
+                                <i class="fas fa-shuttlecock"></i>
+                                <div>Badminton</div>
+                            </div>
+                            <div class="sport-option" data-sport="basketball" data-price="40">
+                                <i class="fas fa-basketball"></i>
+                                <div>Basketball</div>
+                            </div>
+                            <div class="sport-option" data-sport="football" data-price="50">
+                                <i class="fas fa-futbol"></i>
+                                <div>Futsal</div>
+                            </div>
+                            <div class="sport-option" data-sport="tennis" data-price="35">
+                                <i class="fas fa-table-tennis-paddle-ball"></i>
+                                <div>Tennis</div>
+                            </div>
+                            <div class="sport-option" data-sport="volleyball" data-price="35">
+                                <i class="fas fa-volleyball"></i>
+                                <div>Volleyball</div>
+                            </div>
+                            <div class="sport-option" data-sport="squash" data-price="20">
+                                <i class="fas fa-square"></i>
+                                <div>Squash</div>
+                            </div>
+                            <div class="sport-option" data-sport="tabletennis" data-price="15">
+                                <i class="fas fa-table-tennis-paddle-ball"></i>
+                                <div>Table Tennis</div>
+                            </div>
+                            <div class="sport-option" data-sport="cricket" data-price="30">
+                                <i class="fas fa-cricket-bat-ball"></i>
+                                <div>Cricket Nets</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 2: Court Selection -->
+                    <div class="booking-step" id="step2">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">2</div>
+                            <h3 class="booking-step-title">Select Court</h3>
+                        </div>
+                        <div class="court-options" id="courtOptions">
+                            <!-- Courts will be populated dynamically -->
+                            <div class="court-option" data-court="Court 1">
+                                <div class="court-name">Court 1</div>
+                                <div class="court-info">Standard Court • Indoor</div>
+                            </div>
+                            <div class="court-option" data-court="Court 2">
+                                <div class="court-name">Court 2</div>
+                                <div class="court-info">Standard Court • Indoor</div>
+                            </div>
+                            <div class="court-option" data-court="Court 3">
+                                <div class="court-name">Court 3</div>
+                                <div class="court-info">Premium Court • Indoor</div>
+                            </div>
+                            <div class="court-option" data-court="Court 4">
+                                <div class="court-name">Court 4</div>
+                                <div class="court-info">Premium Court • Indoor</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 3: Date Selection -->
+                    <div class="booking-step" id="step3">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">3</div>
+                            <h3 class="booking-step-title">Select Date</h3>
+                        </div>
+                        <div class="date-picker" id="datePicker">
+                            <!-- Dates will be populated dynamically -->
+                        </div>
+                    </div>
+
+                    <!-- Step 4: Time Selection -->
+                    <div class="booking-step" id="step4">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">4</div>
+                            <h3 class="booking-step-title">Select Time Slot</h3>
+                        </div>
+                        <div class="time-slots" id="timeSlots">
+                            <div class="time-slot" data-time="06:00">06:00 AM</div>
+                            <div class="time-slot" data-time="07:00">07:00 AM</div>
+                            <div class="time-slot" data-time="08:00">08:00 AM</div>
+                            <div class="time-slot" data-time="09:00">09:00 AM</div>
+                            <div class="time-slot" data-time="10:00">10:00 AM</div>
+                            <div class="time-slot" data-time="11:00">11:00 AM</div>
+                            <div class="time-slot" data-time="12:00">12:00 PM</div>
+                            <div class="time-slot" data-time="13:00">01:00 PM</div>
+                            <div class="time-slot" data-time="14:00">02:00 PM</div>
+                            <div class="time-slot unavailable" data-time="15:00">03:00 PM</div>
+                            <div class="time-slot" data-time="16:00">04:00 PM</div>
+                            <div class="time-slot unavailable" data-time="17:00">05:00 PM</div>
+                            <div class="time-slot" data-time="18:00">06:00 PM</div>
+                            <div class="time-slot" data-time="19:00">07:00 PM</div>
+                            <div class="time-slot unavailable" data-time="20:00">08:00 PM</div>
+                            <div class="time-slot" data-time="21:00">09:00 PM</div>
+                            <div class="time-slot" data-time="22:00">10:00 PM</div>
+                        </div>
+                    </div>
+
+                    <!-- Step 5: Duration -->
+                    <div class="booking-step" id="step5">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">5</div>
+                            <h3 class="booking-step-title">Select Duration</h3>
+                        </div>
+                        <div class="sport-options" id="durationOptions">
+                            <div class="sport-option selected" data-duration="1">
+                                <i class="fas fa-clock"></i>
+                                <div>1 Hour</div>
+                            </div>
+                            <div class="sport-option" data-duration="1.5">
+                                <i class="fas fa-clock"></i>
+                                <div>1.5 Hours</div>
+                            </div>
+                            <div class="sport-option" data-duration="2">
+                                <i class="fas fa-clock"></i>
+                                <div>2 Hours</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Step 6: Contact Info -->
+                    <div class="booking-step" id="step6">
+                        <div class="booking-step-header">
+                            <div class="booking-step-number">6</div>
+                            <h3 class="booking-step-title">Your Details</h3>
+                        </div>
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="fullName">Full Name *</label>
+                                <input type="text" class="form-control" id="fullName" placeholder="John Doe">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="email">Email Address *</label>
+                                <input type="email" class="form-control" id="email" placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="phone">Phone Number *</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+1 234 567 890">
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="players">Number of Players</label>
+                                <select class="form-control" id="players">
+                                    <option value="2">2 Players</option>
+                                    <option value="4">4 Players</option>
+                                    <option value="6">6 Players</option>
+                                    <option value="8">8 Players</option>
+                                    <option value="10">10+ Players</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="notes">Special Requests (Optional)</label>
+                            <textarea class="form-control" id="notes"
+                                placeholder="Any special requests or equipment needed..."></textarea>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Booking Summary Sidebar -->
+                <div class="booking-summary" id="bookingSummary">
+                    <h3 class="summary-title">Booking Summary</h3>
+
+                    <div class="summary-item">
+                        <span class="summary-label">Sport</span>
+                        <span class="summary-value" id="summarySport">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Court</span>
+                        <span class="summary-value" id="summaryCourt">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Date</span>
+                        <span class="summary-value" id="summaryDate">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Time</span>
+                        <span class="summary-value" id="summaryTime">Not selected</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Duration</span>
+                        <span class="summary-value" id="summaryDuration">1 Hour</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="summary-label">Rate</span>
+                        <span class="summary-value" id="summaryRate">$0/hr</span>
+                    </div>
+
+                    <div class="summary-total">
+                        <span>Total</span>
+                        <span class="summary-total-value" id="summaryTotal">$0.00</span>
+                    </div>
+
+                    <button class="btn btn-primary btn-block mt-3" id="confirmBookingBtn" onclick="confirmBooking()">
+                        <i class="fas fa-check"></i>
+                        Confirm Booking
+                    </button>
+
+                    <p style="text-align: center; color: var(--text-gray); font-size: 0.875rem; margin-top: 1rem;">
+                        <i class="fas fa-lock"></i> Secure booking • Pay at venue
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Confirmation Modal -->
+    <div class="modal-overlay" id="confirmationModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Booking Confirmed!</h3>
+                <button class="modal-close" onclick="closeModal('confirmationModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div style="text-align: center;">
+                <div class="success-icon">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h4 style="margin-bottom: 0.5rem;">Thank You!</h4>
+                <p style="color: var(--text-gray); margin-bottom: 1.5rem;">Your booking has been confirmed. A
+                    confirmation email has been sent to your email address.</p>
+                <div
+                    style="background: var(--background); border-radius: 8px; padding: 1rem; text-align: left; margin-bottom: 1.5rem;">
+                    <p><strong>Booking Reference:</strong> <span id="bookingRef">SPZ-000000</span></p>
+                    <p><strong>Date & Time:</strong> <span id="bookingDateTime">-</span></p>
+                    <p><strong>Location:</strong> <span id="bookingLocation">SportZone Indoor Arena</span></p>
+                </div>
+                <div class="d-flex gap-2">
+                    <a href="booking-history.html" class="btn btn-primary" style="flex: 1;">View My Bookings</a>
+                    <a href="index.html" class="btn btn-secondary" style="flex: 1;">Back to Home</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <i class="fas fa-volleyball-ball"></i>
+                        SportZone
+                    </div>
+                    <p class="footer-desc">Premium indoor sports facilities for everyone. Book courts, join leagues, and
+                        play your favorite sports with ease.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="facilities.html" class="footer-link">Facilities</a></li>
+                        <li><a href="pricing.html" class="footer-link">Pricing</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Sports</h4>
+                    <ul class="footer-links">
+                        <li><a href="booking.html?sport=badminton" class="footer-link">Badminton</a></li>
+                        <li><a href="booking.html?sport=basketball" class="footer-link">Basketball</a></li>
+                        <li><a href="booking.html?sport=football" class="footer-link">Futsal</a></li>
+                        <li><a href="booking.html?sport=tennis" class="footer-link">Tennis</a></li>
+                        <li><a href="booking.html?sport=volleyball" class="footer-link">Volleyball</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+1234567890" class="footer-link"><i class="fas fa-phone"></i> +1 234 567
+                                890</a></li>
+                        <li><a href="mailto:info@sportzone.com" class="footer-link"><i class="fas fa-envelope"></i>
+                                info@sportzone.com</a></li>
+                        <li><span class="footer-link"><i class="fas fa-location-dot"></i> 123 Sports Avenue, City</span>
+                        </li>
+                        <li><span class="footer-link"><i class="fas fa-clock"></i> Mon-Sun: 6AM - 11PM</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 SportZone. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#" class="footer-link">Privacy Policy</a>
+                    <a href="#" class="footer-link">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/booking.js"></script>
+</body>
+
+</html>

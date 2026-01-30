@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SportZone - Indoor Sports Club</title>
+  <meta name="description" content="Book your favorite indoor sports courts at SportZone. Badminton, Basketball, Football, Tennis and more!">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="index.html" class="nav-logo">
+        <i class="fas fa-volleyball-ball"></i>
+        SportZone
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+        <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <a href="login.html" class="btn btn-ghost">Login</a>
+        <a href="booking.html" class="btn btn-primary">Book Now</a>
+      </div>
+      <button class="mobile-menu-btn" id="mobileMenuBtn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Navigation -->
+  <div class="mobile-nav" id="mobileNav">
+    <ul class="mobile-nav-links">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="facilities.html" class="mobile-nav-link">Facilities</a></li>
+      <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+      <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+      <li><a href="booking.html" class="btn btn-primary btn-block mt-2">Book Now</a></li>
+    </ul>
+  </div>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <h1 class="hero-title">Your Game, Your Court, Your Time</h1>
+        <p class="hero-subtitle">Book premium indoor sports facilities in seconds. Play badminton, basketball, football, tennis and more at state-of-the-art courts.</p>
+        <div class="hero-actions">
+          <a href="booking.html" class="btn btn-accent btn-lg">
+            <i class="fas fa-calendar-check"></i>
+            Book a Court
+          </a>
+          <a href="facilities.html" class="btn btn-secondary btn-lg" style="background: transparent; border-color: white; color: white;">
+            <i class="fas fa-eye"></i>
+            View Facilities
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image">
+      <svg viewBox="0 0 500 500" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="250" cy="250" r="200" stroke="white" stroke-width="2" opacity="0.3"/>
+        <circle cx="250" cy="250" r="150" stroke="white" stroke-width="2" opacity="0.3"/>
+        <circle cx="250" cy="250" r="100" stroke="white" stroke-width="2" opacity="0.3"/>
+        <path d="M150 250 Q250 150 350 250 Q250 350 150 250" stroke="white" stroke-width="3" fill="none" opacity="0.5"/>
+      </svg>
+    </div>
+  </section>
+
+  <!-- Sports Section -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Choose Your Sport</h2>
+        <p class="section-subtitle">We offer a wide range of indoor sports facilities for players of all skill levels</p>
+      </div>
+      <div class="grid grid-4">
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=badminton'">
+          <div class="sport-icon">
+            <i class="fas fa-shuttlecock"></i>
+          </div>
+          <h3 class="sport-name">Badminton</h3>
+          <p class="sport-courts">8 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=basketball'">
+          <div class="sport-icon">
+            <i class="fas fa-basketball"></i>
+          </div>
+          <h3 class="sport-name">Basketball</h3>
+          <p class="sport-courts">4 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=football'">
+          <div class="sport-icon">
+            <i class="fas fa-futbol"></i>
+          </div>
+          <h3 class="sport-name">Futsal</h3>
+          <p class="sport-courts">6 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=tennis'">
+          <div class="sport-icon">
+            <i class="fas fa-table-tennis-paddle-ball"></i>
+          </div>
+          <h3 class="sport-name">Tennis</h3>
+          <p class="sport-courts">4 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=volleyball'">
+          <div class="sport-icon">
+            <i class="fas fa-volleyball"></i>
+          </div>
+          <h3 class="sport-name">Volleyball</h3>
+          <p class="sport-courts">3 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=squash'">
+          <div class="sport-icon">
+            <i class="fas fa-square"></i>
+          </div>
+          <h3 class="sport-name">Squash</h3>
+          <p class="sport-courts">4 Courts Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=tabletennis'">
+          <div class="sport-icon">
+            <i class="fas fa-table-tennis-paddle-ball"></i>
+          </div>
+          <h3 class="sport-name">Table Tennis</h3>
+          <p class="sport-courts">10 Tables Available</p>
+        </div>
+        <div class="sport-card" onclick="window.location.href='booking.html?sport=cricket'">
+          <div class="sport-icon">
+            <i class="fas fa-cricket-bat-ball"></i>
+          </div>
+          <h3 class="sport-name">Cricket Nets</h3>
+          <p class="sport-courts">6 Nets Available</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section class="section" style="background: white;">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">How It Works</h2>
+        <p class="section-subtitle">Book your court in just 3 simple steps</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <div class="step-number">1</div>
+          <h3 class="step-title">Choose Your Sport</h3>
+          <p class="step-desc">Select from our wide range of indoor sports facilities</p>
+        </div>
+        <div class="step">
+          <div class="step-number">2</div>
+          <h3 class="step-title">Pick Date & Time</h3>
+          <p class="step-desc">Choose your preferred date and available time slot</p>
+        </div>
+        <div class="step">
+          <div class="step-number">3</div>
+          <h3 class="step-title">Confirm & Play</h3>
+          <p class="step-desc">Complete your booking and get ready to play!</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stats Section -->
+  <section class="section" style="background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%); color: white;">
+    <div class="container">
+      <div class="stats">
+        <div class="stat">
+          <div class="stat-number" style="color: #FDD835;">5000+</div>
+          <div class="stat-label" style="color: rgba(255,255,255,0.9);">Active Members</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" style="color: #FDD835;">45+</div>
+          <div class="stat-label" style="color: rgba(255,255,255,0.9);">Sports Courts</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" style="color: #FDD835;">50K+</div>
+          <div class="stat-label" style="color: rgba(255,255,255,0.9);">Bookings Made</div>
+        </div>
+        <div class="stat">
+          <div class="stat-number" style="color: #FDD835;">4.9</div>
+          <div class="stat-label" style="color: rgba(255,255,255,0.9);">Customer Rating</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">What Our Members Say</h2>
+        <p class="section-subtitle">Join thousands of satisfied players who love SportZone</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Best sports facility in town! The courts are always clean and well-maintained. Booking is super easy through their website."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">AK</div>
+            <div>
+              <div class="testimonial-name">Ahmed Khan</div>
+              <div class="testimonial-role">Badminton Player</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"I've been a member for 2 years now. The staff is friendly, facilities are top-notch, and the pricing is very reasonable."</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">SM</div>
+            <div>
+              <div class="testimonial-name">Sarah Miller</div>
+              <div class="testimonial-role">Tennis Enthusiast</div>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <p class="testimonial-text">"Our company has regular futsal games here. Great environment for team building. Highly recommend for corporate events!"</p>
+          <div class="testimonial-author">
+            <div class="testimonial-avatar">RJ</div>
+            <div>
+              <div class="testimonial-name">Ryan Johnson</div>
+              <div class="testimonial-role">Corporate Client</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA Section -->
+  <section class="section" style="background: linear-gradient(135deg, #212121 0%, #424242 100%); color: white; text-align: center;">
+    <div class="container">
+      <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Ready to Play?</h2>
+      <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem; max-width: 600px; margin-left: auto; margin-right: auto;">Join SportZone today and get access to premium indoor sports facilities. First-time users get 20% off!</p>
+      <div class="hero-actions" style="justify-content: center;">
+        <a href="register.html" class="btn btn-accent btn-lg">
+          <i class="fas fa-user-plus"></i>
+          Sign Up Now
+        </a>
+        <a href="pricing.html" class="btn btn-secondary btn-lg" style="border-color: white; color: white;">
+          View Pricing
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <div class="footer-brand">
+            <i class="fas fa-volleyball-ball"></i>
+            SportZone
+          </div>
+          <p class="footer-desc">Premium indoor sports facilities for everyone. Book courts, join leagues, and play your favorite sports with ease.</p>
+          <div class="footer-social">
+            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+            <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="facilities.html" class="footer-link">Facilities</a></li>
+            <li><a href="pricing.html" class="footer-link">Pricing</a></li>
+            <li><a href="about.html" class="footer-link">About Us</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Sports</h4>
+          <ul class="footer-links">
+            <li><a href="booking.html?sport=badminton" class="footer-link">Badminton</a></li>
+            <li><a href="booking.html?sport=basketball" class="footer-link">Basketball</a></li>
+            <li><a href="booking.html?sport=football" class="footer-link">Futsal</a></li>
+            <li><a href="booking.html?sport=tennis" class="footer-link">Tennis</a></li>
+            <li><a href="booking.html?sport=volleyball" class="footer-link">Volleyball</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-title">Contact Us</h4>
+          <ul class="footer-links">
+            <li><a href="tel:+1234567890" class="footer-link"><i class="fas fa-phone"></i> +1 234 567 890</a></li>
+            <li><a href="mailto:info@sportzone.com" class="footer-link"><i class="fas fa-envelope"></i> info@sportzone.com</a></li>
+            <li><span class="footer-link"><i class="fas fa-location-dot"></i> 123 Sports Avenue, City</span></li>
+            <li><span class="footer-link"><i class="fas fa-clock"></i> Mon-Sun: 6AM - 11PM</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copyright">&copy; 2026 SportZone. All rights reserved.</p>
+        <div class="footer-bottom-links">
+          <a href="#" class="footer-link">Privacy Policy</a>
+          <a href="#" class="footer-link">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

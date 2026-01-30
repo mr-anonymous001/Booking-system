@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Facilities - SportZone</title>
+    <meta name="description"
+        content="Explore our world-class indoor sports facilities including badminton, basketball, futsal, tennis courts and more.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-volleyball-ball"></i>
+                SportZone
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="facilities.html" class="nav-link active">Facilities</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Login</a>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="facilities.html" class="mobile-nav-link">Facilities</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+            <li><a href="booking.html" class="btn btn-primary btn-block mt-2">Book Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Our Facilities</h1>
+            <div class="page-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Facilities</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Facilities Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">World-Class Sports Facilities</h2>
+                <p class="section-subtitle">State-of-the-art indoor courts and equipment for an exceptional playing
+                    experience</p>
+            </div>
+
+            <div class="grid grid-3">
+                <!-- Badminton -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-shuttlecock"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Badminton Courts</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 8 Courts</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Professional-grade
+                            badminton courts with Yonex flooring, proper lighting, and climate control for optimal play.
+                        </p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">AC</span>
+                            <span class="amenity-tag">LED Lights</span>
+                            <span class="amenity-tag">Yonex Floor</span>
+                            <span class="amenity-tag">Equipment</span>
+                        </div>
+                        <a href="booking.html?sport=badminton" class="btn btn-primary btn-block">Book Now - $25/hr</a>
+                    </div>
+                </div>
+
+                <!-- Basketball -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-basketball"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Basketball Courts</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 4 Courts</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Full-size and
+                            half-size courts with NBA-standard hoops, maple wood flooring, and electronic scoreboards.
+                        </p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">AC</span>
+                            <span class="amenity-tag">Scoreboard</span>
+                            <span class="amenity-tag">Maple Floor</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=basketball" class="btn btn-primary btn-block">Book Now - $40/hr</a>
+                    </div>
+                </div>
+
+                <!-- Futsal -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-futbol"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Futsal Pitches</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 6 Pitches</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">FIFA-approved
+                            artificial turf pitches for 5-a-side and 7-a-side games with professional goal posts.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">Turf</span>
+                            <span class="amenity-tag">Goal Posts</span>
+                            <span class="amenity-tag">Jerseys</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=football" class="btn btn-primary btn-block">Book Now - $50/hr</a>
+                    </div>
+                </div>
+
+                <!-- Tennis -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-table-tennis-paddle-ball"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Tennis Courts</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 4 Courts</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Premium hard courts
+                            with professional-grade surfaces, proper net systems, and umpire chairs.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">Hard Court</span>
+                            <span class="amenity-tag">LED Lights</span>
+                            <span class="amenity-tag">Rackets</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=tennis" class="btn btn-primary btn-block">Book Now - $35/hr</a>
+                    </div>
+                </div>
+
+                <!-- Volleyball -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-volleyball"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Volleyball Courts</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 3 Courts</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Indoor volleyball
+                            courts with adjustable nets, padded floors, and proper court markings.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">AC</span>
+                            <span class="amenity-tag">Padded Floor</span>
+                            <span class="amenity-tag">Nets</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=volleyball" class="btn btn-primary btn-block">Book Now - $35/hr</a>
+                    </div>
+                </div>
+
+                <!-- Squash -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-square"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Squash Courts</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 4 Courts</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Glass-back squash
+                            courts with world-standard dimensions, viewing gallery, and equipment rental.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">Glass Back</span>
+                            <span class="amenity-tag">AC</span>
+                            <span class="amenity-tag">Rackets</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=squash" class="btn btn-primary btn-block">Book Now - $20/hr</a>
+                    </div>
+                </div>
+
+                <!-- Table Tennis -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-table-tennis-paddle-ball"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Table Tennis</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 10 Tables</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Competition-grade
+                            tables with ITTF-approved surfaces, robot machines for practice, and coaching available.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">AC</span>
+                            <span class="amenity-tag">Robot Machine</span>
+                            <span class="amenity-tag">Paddles</span>
+                            <span class="amenity-tag">Balls</span>
+                        </div>
+                        <a href="booking.html?sport=tabletennis" class="btn btn-primary btn-block">Book Now - $15/hr</a>
+                    </div>
+                </div>
+
+                <!-- Cricket Nets -->
+                <div class="facility-card">
+                    <div class="facility-image">
+                        <i class="fas fa-cricket-bat-ball"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Cricket Nets</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-layer-group"></i> 6 Nets</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 11PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">Professional cricket
+                            practice nets with bowling machines, real turf pitches, and video analysis.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">Bowling Machine</span>
+                            <span class="amenity-tag">Turf</span>
+                            <span class="amenity-tag">Gear</span>
+                            <span class="amenity-tag">Video</span>
+                        </div>
+                        <a href="booking.html?sport=cricket" class="btn btn-primary btn-block">Book Now - $30/hr</a>
+                    </div>
+                </div>
+
+                <!-- Swimming Pool -->
+                <div class="facility-card">
+                    <div class="facility-image" style="background: linear-gradient(135deg, #1976D2, #42A5F5);">
+                        <i class="fas fa-person-swimming"></i>
+                    </div>
+                    <div class="facility-content">
+                        <h3 class="facility-name">Swimming Pool</h3>
+                        <div class="facility-meta">
+                            <span><i class="fas fa-water"></i> Olympic Size</span>
+                            <span><i class="fas fa-clock"></i> 6AM - 10PM</span>
+                        </div>
+                        <p style="color: var(--text-gray); margin-bottom: 1rem; font-size: 0.9rem;">
+                            Temperature-controlled Olympic-size pool with separate lanes for lap swimming and
+                            recreational use.</p>
+                        <div class="facility-amenities">
+                            <span class="amenity-tag">Heated</span>
+                            <span class="amenity-tag">8 Lanes</span>
+                            <span class="amenity-tag">Lockers</span>
+                            <span class="amenity-tag">Coaching</span>
+                        </div>
+                        <button class="btn btn-secondary btn-block" disabled>Coming Soon</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Amenities Section -->
+    <section class="section" style="background: white;">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Club Amenities</h2>
+                <p class="section-subtitle">Everything you need for a complete sports experience</p>
+            </div>
+            <div class="grid grid-4">
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-shower"></i>
+                    </div>
+                    <h3 class="sport-name">Locker Rooms</h3>
+                    <p class="sport-courts">Hot showers & lockers</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-parking"></i>
+                    </div>
+                    <h3 class="sport-name">Free Parking</h3>
+                    <p class="sport-courts">200+ parking spaces</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3 class="sport-name">Sports Café</h3>
+                    <p class="sport-courts">Healthy food & drinks</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-store"></i>
+                    </div>
+                    <h3 class="sport-name">Pro Shop</h3>
+                    <p class="sport-courts">Equipment & gear</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-wifi"></i>
+                    </div>
+                    <h3 class="sport-name">Free WiFi</h3>
+                    <p class="sport-courts">High-speed internet</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-first-aid"></i>
+                    </div>
+                    <h3 class="sport-name">First Aid</h3>
+                    <p class="sport-courts">Medical assistance</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-couch"></i>
+                    </div>
+                    <h3 class="sport-name">Lounge Area</h3>
+                    <p class="sport-courts">Comfortable waiting</p>
+                </div>
+                <div class="sport-card" style="cursor: default;">
+                    <div class="sport-icon">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="sport-name">Live Streaming</h3>
+                    <p class="sport-courts">Watch & record games</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section"
+        style="background: linear-gradient(135deg, #2E7D32 0%, #4CAF50 100%); color: white; text-align: center;">
+        <div class="container">
+            <h2 style="font-size: 2.5rem; margin-bottom: 1rem;">Ready to Play?</h2>
+            <p style="font-size: 1.25rem; opacity: 0.9; margin-bottom: 2rem;">Book your favorite court now and start
+                playing!</p>
+            <a href="booking.html" class="btn btn-accent btn-lg">
+                <i class="fas fa-calendar-check"></i> Book a Court
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <i class="fas fa-volleyball-ball"></i>
+                        SportZone
+                    </div>
+                    <p class="footer-desc">Premium indoor sports facilities for everyone.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="facilities.html" class="footer-link">Facilities</a></li>
+                        <li><a href="pricing.html" class="footer-link">Pricing</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Sports</h4>
+                    <ul class="footer-links">
+                        <li><a href="booking.html?sport=badminton" class="footer-link">Badminton</a></li>
+                        <li><a href="booking.html?sport=basketball" class="footer-link">Basketball</a></li>
+                        <li><a href="booking.html?sport=football" class="footer-link">Futsal</a></li>
+                        <li><a href="booking.html?sport=tennis" class="footer-link">Tennis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+1234567890" class="footer-link"><i class="fas fa-phone"></i> +1 234 567
+                                890</a></li>
+                        <li><a href="mailto:info@sportzone.com" class="footer-link"><i class="fas fa-envelope"></i>
+                                info@sportzone.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 SportZone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>

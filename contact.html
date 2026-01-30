@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - SportZone</title>
+    <meta name="description"
+        content="Get in touch with SportZone. Contact us for bookings, inquiries, or any questions about our indoor sports facilities.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <i class="fas fa-volleyball-ball"></i>
+                SportZone
+            </a>
+            <ul class="nav-links">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="facilities.html" class="nav-link">Facilities</a></li>
+                <li><a href="pricing.html" class="nav-link">Pricing</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="contact.html" class="nav-link active">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <a href="login.html" class="btn btn-ghost">Login</a>
+                <a href="booking.html" class="btn btn-primary">Book Now</a>
+            </div>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Navigation -->
+    <div class="mobile-nav" id="mobileNav">
+        <ul class="mobile-nav-links">
+            <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+            <li><a href="facilities.html" class="mobile-nav-link">Facilities</a></li>
+            <li><a href="pricing.html" class="mobile-nav-link">Pricing</a></li>
+            <li><a href="about.html" class="mobile-nav-link">About</a></li>
+            <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+            <li><a href="login.html" class="mobile-nav-link">Login</a></li>
+            <li><a href="booking.html" class="btn btn-primary btn-block mt-2">Book Now</a></li>
+        </ul>
+    </div>
+
+    <!-- Page Header -->
+    <div class="page-header">
+        <div class="container">
+            <h1 class="page-title">Contact Us</h1>
+            <div class="page-breadcrumb">
+                <a href="index.html">Home</a>
+                <i class="fas fa-chevron-right"></i>
+                <span>Contact</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Contact Section -->
+    <section class="section">
+        <div class="container">
+            <div class="contact-grid">
+                <!-- Contact Form -->
+                <div>
+                    <h2 style="margin-bottom: 0.5rem;">Send Us a Message</h2>
+                    <p style="color: var(--text-gray); margin-bottom: 2rem;">Have a question or feedback? We'd love to
+                        hear from you!</p>
+
+                    <form id="contactForm" class="card" style="padding: 2rem;">
+                        <div class="grid grid-2">
+                            <div class="form-group">
+                                <label class="form-label" for="contactName">Your Name *</label>
+                                <input type="text" class="form-control" id="contactName" placeholder="John Doe"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label class="form-label" for="contactEmail">Email Address *</label>
+                                <input type="email" class="form-control" id="contactEmail"
+                                    placeholder="john@example.com" required>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactPhone">Phone Number</label>
+                            <input type="tel" class="form-control" id="contactPhone" placeholder="+1 234 567 890">
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactSubject">Subject *</label>
+                            <select class="form-control" id="contactSubject" required>
+                                <option value="">Select a subject</option>
+                                <option value="booking">Booking Inquiry</option>
+                                <option value="membership">Membership Questions</option>
+                                <option value="corporate">Corporate Events</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="complaint">Complaint</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label class="form-label" for="contactMessage">Message *</label>
+                            <textarea class="form-control" id="contactMessage" placeholder="How can we help you?"
+                                required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-lg">
+                            <i class="fas fa-paper-plane"></i> Send Message
+                        </button>
+                    </form>
+                </div>
+
+                <!-- Contact Info -->
+                <div>
+                    <h2 style="margin-bottom: 0.5rem;">Get in Touch</h2>
+                    <p style="color: var(--text-gray); margin-bottom: 2rem;">Reach out to us through any of these
+                        channels</p>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-title">Phone</div>
+                            <div class="contact-info-text">
+                                <a href="tel:+1234567890" style="color: var(--primary-green);">+1 234 567 890</a><br>
+                                <a href="tel:+1234567891" style="color: var(--primary-green);">+1 234 567 891</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-title">Email</div>
+                            <div class="contact-info-text">
+                                <a href="mailto:info@sportzone.com"
+                                    style="color: var(--primary-green);">info@sportzone.com</a><br>
+                                <a href="mailto:support@sportzone.com"
+                                    style="color: var(--primary-green);">support@sportzone.com</a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon">
+                            <i class="fas fa-location-dot"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-title">Address</div>
+                            <div class="contact-info-text">
+                                123 Sports Avenue<br>
+                                Downtown District, City 12345
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-info-card">
+                        <div class="contact-info-icon" style="background: linear-gradient(135deg, #F57C00, #FFB74D);">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <div class="contact-info-title">Operating Hours</div>
+                            <div class="contact-info-text">
+                                Monday - Friday: 6:00 AM - 11:00 PM<br>
+                                Saturday - Sunday: 7:00 AM - 10:00 PM
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Social Media -->
+                    <div style="margin-top: 2rem;">
+                        <h4 style="margin-bottom: 1rem;">Follow Us</h4>
+                        <div class="d-flex gap-2">
+                            <a href="#"
+                                style="width: 50px; height: 50px; background: var(--primary-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform 0.2s;"
+                                onmouseover="this.style.transform='translateY(-3px)'"
+                                onmouseout="this.style.transform='translateY(0)'">
+                                <i class="fab fa-facebook-f"></i>
+                            </a>
+                            <a href="#"
+                                style="width: 50px; height: 50px; background: var(--primary-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform 0.2s;"
+                                onmouseover="this.style.transform='translateY(-3px)'"
+                                onmouseout="this.style.transform='translateY(0)'">
+                                <i class="fab fa-twitter"></i>
+                            </a>
+                            <a href="#"
+                                style="width: 50px; height: 50px; background: var(--primary-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform 0.2s;"
+                                onmouseover="this.style.transform='translateY(-3px)'"
+                                onmouseout="this.style.transform='translateY(0)'">
+                                <i class="fab fa-instagram"></i>
+                            </a>
+                            <a href="#"
+                                style="width: 50px; height: 50px; background: var(--primary-green); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; transition: transform 0.2s;"
+                                onmouseover="this.style.transform='translateY(-3px)'"
+                                onmouseout="this.style.transform='translateY(0)'">
+                                <i class="fab fa-youtube"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="section" style="background: white; padding-top: 0;">
+        <div class="container">
+            <div class="map-placeholder" style="border: 2px dashed var(--text-gray);">
+                <div style="text-align: center;">
+                    <i class="fas fa-map-marker-alt" style="font-size: 3rem; margin-bottom: 1rem;"></i>
+                    <p>Interactive Map</p>
+                    <p style="font-size: 0.875rem;">123 Sports Avenue, Downtown District</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="section">
+        <div class="container container-sm">
+            <div class="section-header">
+                <h2 class="section-title">Frequently Asked Questions</h2>
+                <p class="section-subtitle">Quick answers to common questions</p>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    How do I make a booking?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">You can make a booking through our website by clicking on "Book Now"
+                        and following the simple steps to select your sport, court, date, and time. You can also call us
+                        or visit in person.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    What is your cancellation policy?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">Cancellations made 24 hours before the booking time are fully
+                        refundable. Cancellations within 24 hours will incur a 50% charge. No-shows will be charged the
+                        full amount.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do you provide sports equipment?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">Yes! We offer equipment rental for all sports including rackets,
+                        balls, and gear. Premium members get free equipment rental, while others can rent at affordable
+                        rates.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Can I book for corporate events?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">Absolutely! We host corporate events, team building activities, and
+                        private tournaments. Contact our corporate events team for special packages and pricing.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Do you offer coaching services?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">Yes, we have certified coaches for all sports. You can book individual
+                        or group coaching sessions. Pro members receive one free coaching session per month.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">
+                    Is there parking available?
+                    <i class="fas fa-plus"></i>
+                </button>
+                <div class="faq-answer">
+                    <p class="faq-answer-content">Yes, we have free parking for over 200 vehicles. There's also
+                        dedicated parking for people with disabilities near the entrance.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Message Sent Modal -->
+    <div class="modal-overlay" id="messageSentModal">
+        <div class="modal">
+            <div class="modal-header">
+                <h3 class="modal-title">Message Sent!</h3>
+                <button class="modal-close" onclick="closeModal('messageSentModal')">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div style="text-align: center;">
+                <div class="success-icon">
+                    <i class="fas fa-check"></i>
+                </div>
+                <h4 style="margin-bottom: 0.5rem;">Thank You!</h4>
+                <p style="color: var(--text-gray); margin-bottom: 1.5rem;">Your message has been sent successfully.
+                    We'll get back to you within 24 hours.</p>
+                <button class="btn btn-primary" onclick="closeModal('messageSentModal')">
+                    <i class="fas fa-thumbs-up"></i> Got It
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-brand">
+                        <i class="fas fa-volleyball-ball"></i>
+                        SportZone
+                    </div>
+                    <p class="footer-desc">Premium indoor sports facilities for everyone.</p>
+                    <div class="footer-social">
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="footer-title">Quick Links</h4>
+                    <ul class="footer-links">
+                        <li><a href="index.html" class="footer-link">Home</a></li>
+                        <li><a href="facilities.html" class="footer-link">Facilities</a></li>
+                        <li><a href="pricing.html" class="footer-link">Pricing</a></li>
+                        <li><a href="about.html" class="footer-link">About Us</a></li>
+                        <li><a href="contact.html" class="footer-link">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Sports</h4>
+                    <ul class="footer-links">
+                        <li><a href="booking.html?sport=badminton" class="footer-link">Badminton</a></li>
+                        <li><a href="booking.html?sport=basketball" class="footer-link">Basketball</a></li>
+                        <li><a href="booking.html?sport=football" class="footer-link">Futsal</a></li>
+                        <li><a href="booking.html?sport=tennis" class="footer-link">Tennis</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="footer-title">Contact Us</h4>
+                    <ul class="footer-links">
+                        <li><a href="tel:+1234567890" class="footer-link"><i class="fas fa-phone"></i> +1 234 567
+                                890</a></li>
+                        <li><a href="mailto:info@sportzone.com" class="footer-link"><i class="fas fa-envelope"></i>
+                                info@sportzone.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p class="footer-copyright">&copy; 2026 SportZone. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script>
+        // Initialize FAQ accordion
+        document.addEventListener('DOMContentLoaded', function () {
+            const faqQuestions = document.querySelectorAll('.faq-question');
+
+            faqQuestions.forEach(question => {
+                question.addEventListener('click', function () {
+                    const answer = this.nextElementSibling;
+                    const icon = this.querySelector('i');
+
+                    faqQuestions.forEach(q => {
+                        if (q !== this) {
+                            q.nextElementSibling.classList.remove('active');
+                            q.querySelector('i').classList.replace('fa-minus', 'fa-plus');
+                        }
+                    });
+
+                    answer.classList.toggle('active');
+                    icon.classList.toggle('fa-plus');
+                    icon.classList.toggle('fa-minus');
+                });
+            });
+
+            // Contact form submission
+            document.getElementById('contactForm').addEventListener('submit', function (e) {
+                e.preventDefault();
+                openModal('messageSentModal');
+                this.reset();
+            });
+        });
+    </script>
+</body>
+
+</html>
